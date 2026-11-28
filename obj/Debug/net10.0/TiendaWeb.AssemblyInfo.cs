@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TiendaWeb")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c86dcac70586f25e3cf2d12ad1758c47ad3e7a8a")]
 [assembly: System.Reflection.AssemblyProductAttribute("TiendaWeb")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TiendaWeb")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
